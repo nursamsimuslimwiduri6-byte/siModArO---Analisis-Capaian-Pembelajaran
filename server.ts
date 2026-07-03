@@ -70,6 +70,7 @@ Aturan Khusus perumusan TP & ATP untuk SMAN 1 Amonggedo:
      * "Relational" (Menghubungkan antar konsep secara utuh/fungsional)
      * "Extended Abstract" (Mengembangkan prinsip baru/HOTS/evaluasi kritis)
    - "atpText": Target Alur Tujuan Pembelajaran (ATP) - deskripsi singkat bagaimana TP ini mengalir ke TP selanjutnya secara berkesinambungan.
+   - "iktpList": Daftar 2 sampai 4 Indikator Ketercapaian Tujuan Pembelajaran (IKTP) yang spesifik dan operasional untuk mengukur pencapaian TP tersebut.
 
 Pastikan setidaknya ada satu TP yang mencapai level "Relational" atau "Extended Abstract" (HOTS) demi mematuhi program Deep Learning sekolah SMAN 1 Amonggedo.
 ${customInstructions ? `Petunjuk Tambahan Guru: "${customInstructions}"` : ""}`;
@@ -110,9 +111,16 @@ ${customInstructions ? `Petunjuk Tambahan Guru: "${customInstructions}"` : ""}`;
               atpText: {
                 type: Type.STRING,
                 description: "Deskripsi alur / jembatan menuju materi berikutnya"
+              },
+              iktpList: {
+                type: Type.ARRAY,
+                items: {
+                  type: Type.STRING
+                },
+                description: "Daftar indikator ketercapaian tujuan pembelajaran (IKTP)"
               }
             },
-            required: ["tpText", "lingkupMateri", "alokasiWaktu", "semester", "tingkatSOLO", "atpText"]
+            required: ["tpText", "lingkupMateri", "alokasiWaktu", "semester", "tingkatSOLO", "atpText", "iktpList"]
           }
         }
       }

@@ -13,6 +13,7 @@ export interface TPItem {
   semester: "Ganjil" | "Genap";
   tingkatSOLO: "Unistructural" | "Multistructural" | "Relational" | "Extended Abstract";
   atpText?: string;
+  iktpList?: string[]; // Indikator Ketercapaian
 }
 
 export interface MataPelajaran {

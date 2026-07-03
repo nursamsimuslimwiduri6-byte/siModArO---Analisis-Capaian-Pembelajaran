@@ -1,0 +1,6 @@
+{
+  "name": "siModArO Analisis CP & Dekonstruksi TP",
+  "description": "Aplikasi analisis Capaian Pembelajaran (CP) dan dekonstruksi Tujuan Pembelajaran (TP) berbasis SOLO Taxonomy untuk SMAN 1 Amonggedo (Modul 3)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
